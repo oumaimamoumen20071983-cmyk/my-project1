@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #210635;
+    color: #F5D5E0;
+    font-family: sans-serif;
+}
+
+header {
+    background-color: #1a0429;
+    padding: 25px 50px;
+    border-bottom: 2px solid #7B337E;
+    overflow: hidden; 
+}
+
+.logo-area {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo-area span {
+    color: #7B337E;
+}
+
+.nav-menu {
+    float: right;
+}
+
+.nav-menu ul {
+    list-style: none;
+}
+
+.nav-menu li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.nav-menu a {
+    color: #F5D5E0;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.nav-menu a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.welcome-title {
+    font-size: 36px;
+    color: #7B337E;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.home-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.home-pic img {
+    width: 450px;
+    border: 4px solid #420D4B;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    margin-top: 25px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #7B337E;
+}
+
+th {
+    background-color: #7B337E;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    background-color: #1a0429;
+}
+
+.form-box {
+    background-color: #1a0429;
+    width: 380px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 1px solid #7B337E;
+    text-align: left;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: #210635;
+    border: 1px solid #7B337E;
+    color: white;
+}
+
+button {
+    background-color: #7B337E;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    margin-top: 40px;
+}
